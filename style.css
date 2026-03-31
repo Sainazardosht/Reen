@@ -1,0 +1,313 @@
+html, body, div, span, applet, object, iframe,
+h1, h2, h3, h4, h5, h6, p, blockquote, pre,
+a, abbr, acronym, address, big, cite, code,
+del, dfn, em, img, ins, kbd, q, s, samp,
+small, strike, strong, sub, sup, tt, var,
+b, u, i, center,
+dl, dt, dd, ol, ul, li,
+fieldset, form, label, legend,
+table, caption, tbody, tfoot, thead, tr, th, td,
+article, aside, canvas, details, embed, 
+figure, figcaption, footer, header, hgroup, 
+menu, nav, output, ruby, section, summary,
+time, mark, audio, video {
+	margin: 0;
+	padding: 0;
+	border: 0;
+	font-size: 100%;
+	font: inherit;
+	vertical-align: baseline;
+}
+/* HTML5 display-role reset for older browsers */
+article, aside, details, figcaption, figure, 
+footer, header, hgroup, menu, nav, section {
+	display: block;
+}
+body {
+	line-height: 1;
+}
+ol, ul {
+	list-style: none;
+}
+blockquote, q {
+	quotes: none;
+}
+blockquote:before, blockquote:after,
+q:before, q:after {
+	content: '';
+	content: none;
+}
+table {
+	border-collapse: collapse;
+	border-spacing: 0;
+}
+*{
+    box-sizing: border-box;
+}
+/* mycss---------------------------------------------------------------------------------- */
+body{
+    /* background-color: rgb(222, 220, 220); */
+    color: #56606d;
+}
+li a i:hover{
+    color: #02b89b;
+    transition: ease-in-out;
+    transition-duration: 200ms;
+}
+.headermenu .menu ul li :hover{
+    color: #02b89b;
+    transition: ease-in-out;
+    transition-duration: 200ms;
+}
+.top{
+    background-color: #f6f7fa;
+    width: 100%;
+    padding: 10px 200px;
+    display: flex;
+    flex-direction: row;
+    align-items: baseline;
+    justify-content: space-between;
+}
+.top .top-left a{
+    text-decoration: none;
+    color: #56606d;
+}
+.top .top-left p{
+    display: inline;
+    /* padding: 0px 15px; */
+}
+.top .top-left p i{
+    padding: 0px 15px;
+}
+.top .top-right li{
+    display: inline;
+    padding: 0px 10px;
+}
+.top .top-right a{
+    color: #56606d;
+}
+.headermenu{
+    width: 100%;
+    text-transform: uppercase;
+    padding: 30px 200px;
+    background-color: #fff;
+    display: inline-block;
+    position: sticky;
+    top: 0px;
+    z-index: 99999;
+}
+.headermenu {
+    display: flex;
+    flex-direction: row;
+    justify-content: flex-start;
+    align-items: baseline;
+}
+.headermenu .logo h1{
+    font-size: 40px;
+    padding-right: 70px;
+}
+
+.headermenu .menu li {
+    display: inline;
+}
+.headermenu .menu li a {
+    padding: 0px 10px;
+    text-decoration: none;
+    color: #56606d;
+}
+.headermenu .menu .search{
+    padding-left: 200px;
+}
+.content{
+    width: 100%;
+    height: 800px;
+    text-align: center;
+    padding: 300px 0px;
+    display: inline-block;
+    background-image: url(pics/working.jpg);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    position: relative;
+}
+.content .box{
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 800px;
+    background-color: #56606d;
+    opacity: .6;
+
+}
+.content .text{
+    position: relative;
+    z-index: 10;
+}
+.content .text h2{
+    color: #e9f2f6;
+    font-size: 60px;
+    padding: 20px;
+    text-transform: uppercase;
+}
+.content .text p{
+    font-size: 20px;
+    color: #e9f2f6;
+    width: 60%;
+    margin: 0 auto;
+    margin-bottom: 50px;
+    line-height: 25px;
+    word-spacing: 5px;
+}
+.content  .text button{
+    /* margin: 90px 0px 70px 0px;?????????????????????????????????????? */
+    font-size: 20px;
+    text-decoration: none;
+    padding: 15px 35px;
+    color: #e9f2f6;
+    background-color: #02b89b;
+    text-transform: uppercase;
+    border: 0;
+}
+.content .text button:hover{
+    background-color: #f6f7fa;
+    color: #02b89b;
+    border:1px solid #02b89b;
+    transition: ease-in-out;
+    transition-duration: 200ms;
+}
+.content2{
+    padding: 50px 200px 250px 200px;
+}
+.content2 .head h2{
+    font-size: 30px;
+    text-align: center;
+    text-transform: capitalize;
+    margin: 20px;
+}
+.content2 .head p{
+    font-size: 20px;
+    width: 50%;
+    margin: 0 auto;
+    margin-bottom: 50px;
+    line-height: 25px;
+    word-spacing: 5px;
+    text-align: center;
+}
+.content2 .contenthead{
+    padding:0px 20px;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    align-items: flex-start;
+}
+.content2 .headers {
+    padding : 20px;
+}
+.content2 .headers .title{
+    display:flex;
+    font-size: 20px;
+    padding-bottom: 2vh;;
+    /* padding: 0px 10px 10px 10px; */
+    text-transform: capitalize;
+}
+.content2 .headers .title img {
+    width:4vh;
+}
+.content2 .headers p{
+    font-size: 12px;
+    /* width: 60%;
+    margin: 0 auto; */
+    margin-bottom: 50px;
+    line-height: 15px;
+}
+.content3 {
+    padding: 50px 200px 90px 200px;
+    text-align: center;
+    background-color: #f3f4f8;
+}
+
+.content3 .header3 h3{
+    font-size: 20px;
+    padding: 0px 10px 10px 10px;
+    text-transform: capitalize;
+}
+.content3 .header3 p{
+    padding-bottom: 40px;
+}
+.content3 .posts{
+    margin: 20px auto;
+    width: 700px;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: baseline;
+}
+.content3 .posts .post{
+    /* float: left; */
+    /* width: 45%; */
+    margin: 10px;   
+    background-color: #fff;
+}
+
+.content3 .posts h4{
+    padding: 15px;
+    font-size: 15px;
+}
+.content3 .posts a{
+    display: inline-block;
+    text-decoration: none;
+    color: #56606d;
+    font-size: 12px;
+    padding-bottom: 10px;
+}
+.content3 .other{
+    /* margin: 0 auto; */
+    /* width: 730px; */
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    gap:2vh;
+    /* align-items: baseline; */
+    width: 100%;
+    text-transform: uppercase;
+    padding: 0 200px;
+}
+.content3 .other img{
+    width:30vh;
+    height: 30vh;
+}
+.content4{
+    width: 100%;
+    height: 500px;
+    text-align: center;
+    padding: 150px 0px;
+}
+.content4 h2{
+    font-size: 50px;
+    padding: 20px;
+}
+.content4 p{
+    font-size: 20px;
+    width: 60%;
+    margin: 0 auto;
+    margin-bottom: 50px;
+    line-height: 25px;
+    word-spacing: 5px;
+}
+.content4 button{
+    border: 0;
+    font-size: 17px;
+    text-decoration: none;
+    padding: 15px 15px;
+    color: #e9f2f6;
+    background-color: #02b89b;
+    text-transform: uppercase;
+}
+.content4 button:hover{
+    background-color: #f6f7fa;
+    color: #02b89b;
+    border:1px solid #02b89b;
+    transition: ease-in-out;
+    transition-duration: 200ms;
+}
